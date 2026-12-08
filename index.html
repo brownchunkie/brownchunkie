@@ -14,27 +14,276 @@
   <meta property="og:image" content="https://cdn.jsdelivr.net/gh/brownchunkie/brownchunkie/media/logo-png.png">
   <meta property="og:type" content="website">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Brown Chunkie Entertainment","logo":"https://cdn.jsdelivr.net/gh/brownchunkie/brownchunkie/media/logo-png.png"}</script>
-  <style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}html,body{width:100%;height:100dvh;overflow:hidden;background-color:#fff;color:#000;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}body{position:relative}.waves{position:fixed;bottom:0;left:0;width:100%;height:24vh;min-height:110px;max-height:220px;z-index:0;pointer-events:none}.waves use{animation:waveMove 20s cubic-bezier(.55,.5,.45,.5) infinite}.waves use:nth-child(1){animation-delay:-2s;animation-duration:12s}.waves use:nth-child(2){animation-delay:-3s;animation-duration:16s}.waves use:nth-child(3){animation-delay:-4s;animation-duration:21s}.waves use:nth-child(4){animation-delay:-5s;animation-duration:26s}main{position:relative;z-index:1;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}figure{display:flex;align-items:center;justify-content:center;width:100%;max-width:340px;animation:fadeIn 1.4s ease-out forwards}img{width:100%;height:auto;display:block;pointer-events:none}@keyframes fadeIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes waveMove{0%{transform:translate3d(-90px,0,0)}100%{transform:translate3d(86px,0,0)}}@media(max-width:480px){figure{max-width:240px}.waves{height:18vh;min-height:90px}}</style>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+    :root{
+      --p2-bg:#4a2e1f;
+      --p2-text:#faf6f1;
+      --p2-muted:rgba(250,246,241,.82);
+      --p2-card:rgba(255,255,255,.06);
+      --p2-border:rgba(255,255,255,.15);
+      --p2-accent:rgba(250,246,241,.55);
+    }
+    html{scroll-behavior:smooth}
+    html,body{width:100%;min-height:100dvh;overflow-x:hidden;background-color:#fff;color:#000;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+
+    /* TRANG 1 */
+    .page1{position:relative;width:100%;height:100dvh;overflow:hidden;background-color:#fff}
+    .waves{position:absolute;bottom:0;left:0;width:100%;height:24vh;min-height:110px;max-height:220px;z-index:0;pointer-events:none}
+    .waves.low{height:17vh;min-height:85px;max-height:160px}
+    .waves.tall{height:31vh;min-height:135px;max-height:280px}
+    .waves use{animation:waveMove 20s cubic-bezier(.55,.5,.45,.5) infinite}
+    .hero{position:relative;z-index:1;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
+    figure{display:flex;align-items:center;justify-content:center;width:100%;max-width:340px;animation:fadeIn 1.4s ease-out forwards}
+    img{width:100%;height:auto;display:block;pointer-events:none}
+
+    /* TRANG 2 */
+    .page2{
+      width:100%;
+      min-height:100dvh;
+      background-color:var(--p2-bg);
+      color:var(--p2-text);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:96px 24px;
+      transition:background-color .4s ease,color .4s ease;
+    }
+    .container{width:100%;max-width:1080px;margin:0 auto}
+    .sec-gap{margin-top:88px}
+    .sec-head{text-align:center;margin-bottom:48px}
+    .sec-title{
+      font-size:clamp(22px,3vw,30px);
+      font-weight:700;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      line-height:1.35;
+    }
+    .sec-sub{
+      margin-top:12px;
+      font-size:clamp(14px,1.6vw,17px);
+      font-weight:400;
+      color:var(--p2-muted);
+      letter-spacing:.03em;
+    }
+    .sec-head::after{
+      content:"";
+      display:block;
+      width:44px;
+      height:2px;
+      background:var(--p2-accent);
+      margin:20px auto 0;
+      border-radius:2px;
+    }
+
+    .text-sec{text-align:center}
+    .text-sec .sec-head{margin-bottom:28px}
+    .lead-text{
+      max-width:780px;
+      margin:0 auto;
+      font-size:clamp(15px,1.6vw,16.5px);
+      line-height:1.88;
+      color:var(--p2-muted);
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:24px;
+    }
+    .card{
+      background:var(--p2-card);
+      border:1px solid var(--p2-border);
+      border-radius:16px;
+      padding:32px 26px;
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+      transition:transform .35s ease,border-color .35s ease;
+    }
+    .card:hover{transform:translateY(-4px);border-color:var(--p2-accent)}
+    .card-num{
+      font-size:13px;
+      font-weight:600;
+      letter-spacing:.14em;
+      color:var(--p2-accent);
+    }
+    .card-title{
+      font-size:19px;
+      font-weight:600;
+      line-height:1.4;
+      letter-spacing:.01em;
+    }
+    .card-desc{
+      font-size:14.5px;
+      line-height:1.78;
+      color:var(--p2-muted);
+    }
+
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease-out,transform .9s ease-out}
+    .reveal.show{opacity:1;transform:translateY(0)}
+
+    @keyframes fadeIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes waveMove{0%{transform:translate3d(-90px,0,0)}100%{transform:translate3d(86px,0,0)}}
+
+    @media(max-width:860px){
+      .services{grid-template-columns:1fr;gap:18px}
+      .page2{padding:72px 20px}
+      .sec-gap{margin-top:64px}
+    }
+    @media(max-width:480px){
+      figure{max-width:240px}
+      .waves{height:18vh;min-height:90px}
+      .waves.low{height:14vh;min-height:70px}
+      .waves.tall{height:23vh;min-height:115px}
+      .card{padding:26px 20px}
+      .sec-head{margin-bottom:36px}
+    }
+  </style>
 </head>
 <body>
-  <svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" aria-hidden="true">
-    <defs>
-      <path id="w" d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18v44h-352z"/>
-    </defs>
-    <g>
-      <use href="#w" x="48" y="0" fill="rgba(168,143,120,.10)"/>
-      <use href="#w" x="48" y="3" fill="rgba(168,143,120,.14)"/>
-      <use href="#w" x="48" y="5" fill="rgba(168,143,120,.18)"/>
-      <use href="#w" x="48" y="7" fill="rgba(168,143,120,.24)"/>
-    </g>
-  </svg>
+  <section class="page1" aria-label="Trang chủ">
+    <svg id="waves" class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <path id="w" d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18v44h-352z"/>
+      </defs>
+      <g>
+        <use href="#w" x="48" y="0"/>
+        <use href="#w" x="48" y="3"/>
+        <use href="#w" x="48" y="5"/>
+        <use href="#w" x="48" y="7"/>
+      </g>
+    </svg>
 
-  <main>
-    <figure>
-      <img src="https://cdn.jsdelivr.net/gh/brownchunkie/brownchunkie/media/logo-png.png" alt="Brown Chunkie Entertainment">
-    </figure>
-  </main>
+    <div class="hero">
+      <figure>
+        <img id="logoImg" src="https://cdn.jsdelivr.net/gh/brownchunkie/brownchunkie/media/logo-png.png" alt="Brown Chunkie Entertainment">
+      </figure>
+    </div>
+  </section>
 
-  <script>document.addEventListener('contextmenu',e=>e.preventDefault());document.addEventListener('dragstart',e=>e.preventDefault());document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['u','s','c','i','j'].includes(e.key.toLowerCase())||e.key==='F12')e.preventDefault()});</script>
+  <section class="page2" aria-label="Giới thiệu, Lĩnh vực hoạt động và Định hướng phát triển">
+    <div class="container">
+      <div class="text-sec reveal">
+        <div class="sec-head">
+          <h2 class="sec-title">VỀ CHÚNG TÔI</h2>
+          <p class="sec-sub">Đồng hành cùng nghệ sĩ, kiến tạo giá trị âm nhạc</p>
+        </div>
+        <p class="lead-text">Brown Chunkie Entertainment là đơn vị hoạt động trong lĩnh vực giải trí và âm nhạc, tập trung vào việc phát triển nghệ sĩ, sản xuất âm nhạc và phát hành các sản phẩm âm nhạc trên thị trường trong nước và quốc tế. Chúng tôi hướng đến việc xây dựng môi trường sáng tạo chuyên nghiệp, đồng hành cùng nghệ sĩ trong quá trình phát triển sự nghiệp và tạo nên những giá trị âm nhạc bền vững.</p>
+      </div>
+
+      <div class="sec-gap reveal">
+        <div class="sec-head">
+          <h2 class="sec-title">LĨNH VỰC HOẠT ĐỘNG</h2>
+          <p class="sec-sub">Những dịch vụ và hoạt động cốt lõi</p>
+        </div>
+
+        <div class="services">
+          <article class="card">
+            <span class="card-num">01.</span>
+            <h3 class="card-title">Quản lý nghệ sĩ</h3>
+            <p class="card-desc">Định hướng và phát triển sự nghiệp nghệ sĩ thông qua chiến lược xây dựng hình ảnh, quản lý hoạt động âm nhạc, phát triển thương hiệu cá nhân và kết nối các cơ hội hợp tác trong ngành giải trí.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">02.</span>
+            <h3 class="card-title">Phát hành âm nhạc</h3>
+            <p class="card-desc">Hỗ trợ phân phối và phát hành sản phẩm âm nhạc trên các nền tảng kỹ thuật số trong nước và quốc tế. Đồng hành cùng nghệ sĩ trong quá trình đưa tác phẩm đến gần hơn với khán giả, đồng thời quản lý và khai thác giá trị từ các sản phẩm âm nhạc.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">03.</span>
+            <h3 class="card-title">Sản xuất âm nhạc</h3>
+            <p class="card-desc">Cung cấp dịch vụ sáng tạo và sản xuất âm nhạc, bao gồm phát triển ý tưởng, sáng tác, hòa âm phối khí, thu âm, chỉnh sửa giọng hát và hoàn thiện sản phẩm âm thanh theo định hướng nghệ thuật của từng dự án.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="text-sec sec-gap reveal">
+        <div class="sec-head">
+          <h2 class="sec-title">ĐỊNH HƯỚNG PHÁT TRIỂN</h2>
+          <p class="sec-sub">Xây dựng giá trị từ sự sáng tạo</p>
+        </div>
+        <p class="lead-text">Chúng tôi tin rằng mỗi nghệ sĩ đều có bản sắc và câu chuyện âm nhạc riêng. Brown Chunkie Entertainment không chỉ hướng đến việc phát triển các sản phẩm âm nhạc chất lượng mà còn chú trọng xây dựng nền tảng phát triển lâu dài cho nghệ sĩ, mở rộng cơ hội hợp tác và đóng góp vào sự phát triển của ngành công nghiệp âm nhạc.</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (()=>{
+      const modes=[
+        {cls:'',dir:'cross',rgb:'168,143,120',dur:[11,15,20,25],d:'M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18v44h-352z'},
+        {cls:'',dir:'cross',rgb:'138,122,110',dur:[14,19,24,30],d:'M-160 42c15 0 29-14 44-14s29 14 44 14 29-14 44-14 29 14 44 14 29-14 44-14 29 14 44 14 29-14 44-14 29 14 44 14v46h-352z'},
+        {cls:'tall',dir:'same',rgb:'176,146,118',dur:[16,22,28,34],d:'M-160 45c22 0 44-20 88-20s66 20 88 20 44-20 88-20 66 20 88 20v45h-352z'},
+        {cls:'low',dir:'same',rgb:'182,158,134',dur:[12,16,21,26],d:'M-160 40c30 0 58-10 88-10s58 10 88 10 58-10 88-10 58 10 88 10v48h-352z'},
+        {cls:'',dir:'cross',rgb:'152,126,104',dur:[13,18,23,29],d:'M-160 44c50 0 70-19 88-19 18 0 38 19 88 19 50 0 70-19 88-19 18 0 38 19 88 19v44h-352z'}
+      ];
+      let last=-1;
+      try{last=parseInt(sessionStorage.getItem('waveMode'),10)}catch(e){}
+      let idx;
+      do{idx=Math.floor(Math.random()*modes.length)}while(idx===last&&modes.length>1);
+      try{sessionStorage.setItem('waveMode',idx)}catch(e){}
+
+      const m=modes[idx],op=[.10,.14,.18,.24],flip=Math.random()<.5;
+      const svg=document.getElementById('waves');
+      svg.querySelector('#w').setAttribute('d',m.d);
+      if(m.cls)svg.classList.add(m.cls);
+      svg.querySelectorAll('use').forEach((u,i)=>{
+        const speed=m.dur[i]+(Math.random()*3-1.5);
+        const rev=m.dir==='cross'?(i%2===0?flip:!flip):flip;
+        u.setAttribute('fill',`rgba(${m.rgb},${op[i]})`);
+        u.style.animationDuration=`${speed.toFixed(1)}s`;
+        u.style.animationDelay=`-${(Math.random()*speed).toFixed(1)}s`;
+        u.style.animationDirection=rev?'reverse':'normal';
+      });
+
+      const probe=new Image();
+      probe.crossOrigin='anonymous';
+      probe.onload=()=>{
+        try{
+          const c=document.createElement('canvas'),ctx=c.getContext('2d');
+          c.width=64;c.height=64;
+          ctx.drawImage(probe,0,0,64,64);
+          const d=ctx.getImageData(0,0,64,64).data;
+          const bins={};
+          for(let i=0;i<d.length;i+=4){
+            const r=d[i],g=d[i+1],b=d[i+2],a=d[i+3];
+            if(a<160)continue;
+            if(r>242&&g>242&&b>242)continue;
+            const k=`${r>>4},${g>>4},${b>>4}`;
+            if(!bins[k])bins[k]={r:0,g:0,b:0,n:0};
+            bins[k].r+=r;bins[k].g+=g;bins[k].b+=b;bins[k].n++;
+          }
+          let best=null;
+          for(const k in bins){
+            if(!best||bins[k].n>best.n)best=bins[k];
+          }
+          if(best&&best.n>8){
+            const r=Math.round(best.r/best.n),g=Math.round(best.g/best.n),b=Math.round(best.b/best.n);
+            const root=document.documentElement.style;
+            root.setProperty('--p2-bg',`rgb(${r},${g},${b})`);
+            const lum=(.299*r+.587*g+.114*b)/255;
+            if(lum>.62){
+              root.setProperty('--p2-text','#1e1510');
+              root.setProperty('--p2-muted','rgba(30,21,16,.78)');
+              root.setProperty('--p2-card','rgba(0,0,0,.05)');
+              root.setProperty('--p2-border','rgba(0,0,0,.14)');
+              root.setProperty('--p2-accent','rgba(30,21,16,.48)');
+            }
+          }
+        }catch(e){}
+      };
+      probe.src=document.getElementById('logoImg').src;
+
+      const obs=new IntersectionObserver(entries=>{
+        entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('show');obs.unobserve(en.target)}});
+      },{threshold:.12});
+      document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+    })();
+
+    document.addEventListener('contextmenu',e=>e.preventDefault());
+    document.addEventListener('dragstart',e=>e.preventDefault());
+    document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['u','s','c','i','j'].includes(e.key.toLowerCase())||e.key==='F12')e.preventDefault()});
+  </script>
 </body>
 </html>

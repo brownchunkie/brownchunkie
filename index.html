@@ -120,6 +120,72 @@
       color:var(--p2-muted);
     }
 
+    /* TRANG 3 */
+    .page3{
+      position:relative;
+      width:100%;
+      min-height:100dvh;
+      background-color:#fff;
+      color:#1e1510;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      padding:96px 24px 80px;
+    }
+    .page3 .sec-head{margin-bottom:36px}
+    .page3 .sec-sub{color:rgba(30,21,16,.68)}
+    .page3 .sec-head::after{background:rgba(30,21,16,.28)}
+    .socials{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:center;
+      gap:18px;
+    }
+    .social-link{
+      width:56px;
+      height:56px;
+      border-radius:50%;
+      border:1px solid rgba(30,21,16,.15);
+      background-color:#faf8f6;
+      color:var(--p2-bg);
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      text-decoration:none;
+      transition:transform .3s ease,background-color .3s ease,color .3s ease,border-color .3s ease;
+    }
+    .social-link svg{width:22px;height:22px;display:block}
+    .social-link:hover{
+      transform:translateY(-4px);
+      background-color:var(--p2-bg);
+      color:#faf6f1;
+      border-color:var(--p2-bg);
+    }
+    .contact-mail{
+      display:inline-block;
+      margin-top:26px;
+      font-size:14px;
+      letter-spacing:.05em;
+      color:rgba(30,21,16,.72);
+      text-decoration:none;
+      transition:color .25s ease;
+    }
+    .contact-mail:hover{color:var(--p2-bg)}
+    .site-copy{
+      position:absolute;
+      bottom:22px;
+      left:0;
+      width:100%;
+      text-align:center;
+      font-size:11px;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      color:#777;
+      padding:0 16px;
+    }
+
     .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease-out,transform .9s ease-out}
     .reveal.show{opacity:1;transform:translateY(0)}
 
@@ -129,6 +195,7 @@
     @media(max-width:860px){
       .services{grid-template-columns:1fr;gap:18px}
       .page2{padding:72px 20px}
+      .page3{padding:72px 20px 68px}
       .sec-gap{margin-top:64px}
     }
     @media(max-width:480px){
@@ -138,6 +205,10 @@
       .waves.tall{height:23vh;min-height:115px}
       .card{padding:26px 20px}
       .sec-head{margin-bottom:36px}
+      .socials{gap:14px}
+      .social-link{width:50px;height:50px}
+      .social-link svg{width:20px;height:20px}
+      .site-copy{bottom:16px;font-size:10px}
     }
   </style>
 </head>
@@ -180,19 +251,19 @@
 
         <div class="services">
           <article class="card">
-            <span class="card-num">01.</span>
+            <span class="card-num">1/</span>
             <h3 class="card-title">Quản lý nghệ sĩ</h3>
             <p class="card-desc">Định hướng và phát triển sự nghiệp nghệ sĩ thông qua chiến lược xây dựng hình ảnh, quản lý hoạt động âm nhạc, phát triển thương hiệu cá nhân và kết nối các cơ hội hợp tác trong ngành giải trí.</p>
           </article>
 
           <article class="card">
-            <span class="card-num">02.</span>
+            <span class="card-num">2/</span>
             <h3 class="card-title">Phát hành âm nhạc</h3>
-            <p class="card-desc">Hỗ trợ phân phối và phát hành sản phẩm âm nhạc trên các nền tảng kỹ thuật số trong nước và quốc tế. Đồng hành cùng nghệ sĩ trong quá trình đưa tác phẩm đến gần hơn với khán giả, đồng thời quản lý và khai thác giá trị từ các sản phẩm âm nhạc.</p>
+            <p class="card-desc">Hỗ trợ phân phối và phát hành sản phẩm âm nhạc đến hơn 150 nền tảng kỹ thuật số trong nước và quốc tế, bao gồm các dịch vụ nghe nhạc trực tuyến và nền tảng nội dung số phổ biến. Đồng hành cùng nghệ sĩ trong quá trình đưa tác phẩm tiếp cận khán giả toàn cầu, đồng thời hỗ trợ quản lý, phân phối và khai thác giá trị thương mại từ các sản phẩm âm nhạc.</p>
           </article>
 
           <article class="card">
-            <span class="card-num">03.</span>
+            <span class="card-num">3/</span>
             <h3 class="card-title">Sản xuất âm nhạc</h3>
             <p class="card-desc">Cung cấp dịch vụ sáng tạo và sản xuất âm nhạc, bao gồm phát triển ý tưởng, sáng tác, hòa âm phối khí, thu âm, chỉnh sửa giọng hát và hoàn thiện sản phẩm âm thanh theo định hướng nghệ thuật của từng dự án.</p>
           </article>
@@ -207,6 +278,51 @@
         <p class="lead-text">Chúng tôi tin rằng mỗi nghệ sĩ đều có bản sắc và câu chuyện âm nhạc riêng. Brown Chunkie Entertainment không chỉ hướng đến việc phát triển các sản phẩm âm nhạc chất lượng mà còn chú trọng xây dựng nền tảng phát triển lâu dài cho nghệ sĩ, mở rộng cơ hội hợp tác và đóng góp vào sự phát triển của ngành công nghiệp âm nhạc.</p>
       </div>
     </div>
+  </section>
+
+  <section class="page3" aria-label="Kết nối và Mạng xã hội">
+    <div class="container text-sec reveal">
+      <div class="sec-head">
+        <h2 class="sec-title">KẾT NỐI VỚI CHÚNG TÔI</h2>
+        <p class="sec-sub">Theo dõi các kênh chính thức của Brown Chunkie Entertainment</p>
+      </div>
+
+      <div class="socials">
+        <!-- Facebook -->
+        <a class="social-link" href="https://www.facebook.com/Brown.Chunkie" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M13.5 21v-7.6h2.55l.38-2.96H13.5V8.55c0-.86.24-1.44 1.47-1.44h1.57V4.46c-.27-.04-1.2-.12-2.29-.12-2.27 0-3.82 1.38-3.82 3.92v2.18H7.88v2.96h2.55V21h3.07z"/>
+          </svg>
+        </a>
+
+        <!-- Instagram -->
+        <a class="social-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+
+        <!-- YouTube -->
+        <a class="social-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33zM9.75 15.02V8.48l5.75 3.27-5.75 3.27z"/>
+          </svg>
+        </a>
+
+        <!-- TikTok -->
+        <a class="social-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.73a8.18 8.18 0 0 0 4.77 1.52V6.8a4.84 4.84 0 0 1-1-.11z"/>
+          </svg>
+        </a>
+      </div>
+
+      <a class="contact-mail" href="mailto:streamon@brownchunkie.asia">streamon@brownchunkie.asia</a>
+    </div>
+
+    <footer class="site-copy">Copyright &copy; 2026 BROWN CHUNKIE ENTERTAINMENT</footer>
   </section>
 
   <script>

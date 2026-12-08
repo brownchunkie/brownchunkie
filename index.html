@@ -14,16 +14,26 @@
   <meta property="og:image" content="https://cdn.jsdelivr.net/gh/brownchunkie/brownchunkie/media/logo-png.png">
   <meta property="og:type" content="website">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Brown Chunkie Entertainment","logo":"https://cdn.jsdelivr.net/gh/brownchunkie/brownchunkie/media/logo-png.png"}</script>
-  <style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}html,body{width:100%;height:100dvh;overflow:hidden;background-color:#fff;color:#000;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}main{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}figure{display:flex;align-items:center;justify-content:center;width:100%;max-width:340px;animation:fadeIn .8s ease-out forwards}img{width:100%;height:auto;display:block;pointer-events:none}footer{position:fixed;bottom:20px;left:0;width:100%;text-align:center;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#666}@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@media(max-width:480px){figure{max-width:240px}footer{bottom:16px;font-size:10px}}</style>
+  <style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}html,body{width:100%;height:100dvh;overflow:hidden;background-color:#fff;color:#000;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}body{position:relative}.waves{position:fixed;bottom:0;left:0;width:100%;height:24vh;min-height:110px;max-height:220px;z-index:0;pointer-events:none}.waves use{animation:waveMove 20s cubic-bezier(.55,.5,.45,.5) infinite}.waves use:nth-child(1){animation-delay:-2s;animation-duration:12s}.waves use:nth-child(2){animation-delay:-3s;animation-duration:16s}.waves use:nth-child(3){animation-delay:-4s;animation-duration:21s}.waves use:nth-child(4){animation-delay:-5s;animation-duration:26s}main{position:relative;z-index:1;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}figure{display:flex;align-items:center;justify-content:center;width:100%;max-width:340px;animation:fadeIn 1.4s ease-out forwards}img{width:100%;height:auto;display:block;pointer-events:none}@keyframes fadeIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes waveMove{0%{transform:translate3d(-90px,0,0)}100%{transform:translate3d(86px,0,0)}}@media(max-width:480px){figure{max-width:240px}.waves{height:18vh;min-height:90px}}</style>
 </head>
 <body>
+  <svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <path id="w" d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18v44h-352z"/>
+    </defs>
+    <g>
+      <use href="#w" x="48" y="0" fill="rgba(168,143,120,.10)"/>
+      <use href="#w" x="48" y="3" fill="rgba(168,143,120,.14)"/>
+      <use href="#w" x="48" y="5" fill="rgba(168,143,120,.18)"/>
+      <use href="#w" x="48" y="7" fill="rgba(168,143,120,.24)"/>
+    </g>
+  </svg>
+
   <main>
     <figure>
       <img src="https://cdn.jsdelivr.net/gh/brownchunkie/brownchunkie/media/logo-png.png" alt="Brown Chunkie Entertainment">
     </figure>
   </main>
-
-  <footer>Copyright &copy; 2026 BROWN CHUNKIE ENTERTAINMENT</footer>
 
   <script>document.addEventListener('contextmenu',e=>e.preventDefault());document.addEventListener('dragstart',e=>e.preventDefault());document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['u','s','c','i','j'].includes(e.key.toLowerCase())||e.key==='F12')e.preventDefault()});</script>
 </body>
